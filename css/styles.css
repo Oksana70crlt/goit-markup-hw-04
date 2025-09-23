@@ -145,7 +145,8 @@ a.current{
 
 header .nav-link:hover::after,
 header .nav-link:focus::after,
-header .nav-link.current:hover::after{
+header .nav-link.current:hover::after,
+header .nav-link.current:focus::after {
   width: 100%;
 }
 
