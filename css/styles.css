@@ -133,7 +133,8 @@ a.current{
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #2e2f42;  
-  display: block;
+  display: block;  
+  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 header .nav-link:hover::after,
@@ -154,7 +155,7 @@ header .nav-link.current::after{
   height: 4px;             
   border-radius: 2px;      
   background-color: #404BBF;
-  transition: width 250ms cubic-bezier(0.4, 0, 0.2, 1), color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: width 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* контакти в header*/
@@ -175,6 +176,7 @@ header .nav-link.current::after{
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #434455;
+  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* HERO
